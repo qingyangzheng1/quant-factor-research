@@ -131,7 +131,18 @@ PYTHON=/path/to/python bash 一轮挖掘.sh cs full demo 18 40 "--price-gate 0"
 
 ## 数据说明
 
-原始数据约 **3.8GB**，包含 5 张日频表 + 1 张 30/60 分钟高频特征表。**数据文件不随本仓库分发**（GitHub 单文件 100MB / 仓库体积限制，且原始数据受上游数据条款约束）。仓库提供：
+原始数据约 **3.8GB**，包含 5 张日频表 + 1 张 30/60 分钟高频特征表，通过 **GitHub Release `data-v1`** 提供下载：
+
+**https://github.com/qingyangzheng1/quant-factor-research/releases/tag/data-v1**
+
+- `hf2lf_daily_a_share.parquet`（2.47GB）超过 Release 单文件 2GB 限制，已拆为 `part-aa` / `part-ab` 两个分片；下载后按顺序拼接：
+  ```bash
+  cat hf2lf_daily_a_share.parquet.part-aa hf2lf_daily_a_share.parquet.part-ab > hf2lf_daily_a_share.parquet
+  ```
+- 其余表均为完整单文件，下载后按 `数据资料/原始数据/README.md` 的目录结构放置；
+- 原始数据受上游数据条款约束，仅限研究与教育使用。
+
+字段与口径：
 
 - `数据资料/数据说明/特征字典.md`：日频字段、公式和口径；
 - `数据资料/数据说明/高频特征说明.md`：30/60 分钟特征列说明；
@@ -151,9 +162,9 @@ PYTHON=/path/to/python bash 一轮挖掘.sh cs full demo 18 40 "--price-gate 0"
 
 ## 不包含的内容
 
-- `数据资料/原始数据/*.parquet`：原始行情与特征数据（约 3.8GB）；
 - `平台分析/`：第三方平台榜单数据与平台评分拟合，涉及第三方榜单与平台数据，不公开；
-- 2,414 条已剔除因子、171 份实验日志/报告（如需可按需提供脱敏版本）；
+- `挖掘库/结果/`：254 个批次目录、171 份实验日志与报告，不公开；
+- 2,414 条已剔除因子（保留在原始研究环境）；
 - 比赛规则文档与主办方 Demo 附件。
 
 ## 许可与免责声明

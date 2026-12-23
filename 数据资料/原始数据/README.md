@@ -1,6 +1,27 @@
 # 原始数据目录
 
-本目录不包含原始数据；请把自有数据按以下文件名放到这里（或修改 `挖掘库/因子分析/数据与引擎.py` 中的路径）。
+原始数据通过 GitHub Release 提供下载：
+
+**https://github.com/qingyangzheng1/quant-factor-research/releases/tag/data-v1**
+
+```bash
+# 在本目录下执行（示例，Windows 可用浏览器手动下载）
+BASE=https://github.com/qingyangzheng1/quant-factor-research/releases/download/data-v1
+for f in market_daily_a_share.parquet market_moneyflow_a_share.parquet \
+         valuation_daily_a_share.parquet fundamental_daily_a_share.parquet \
+         industry_membership_a_share.parquet; do
+  curl -L -O "$BASE/$f"
+done
+
+# 高频特征表拆分为两个分片，下载后拼接
+curl -L -O "$BASE/hf2lf_daily_a_share.parquet.part-aa"
+curl -L -O "$BASE/hf2lf_daily_a_share.parquet.part-ab"
+mkdir -p hf2lf_daily
+cat hf2lf_daily_a_share.parquet.part-aa hf2lf_daily_a_share.parquet.part-ab \
+  > hf2lf_daily/hf2lf_daily_a_share.parquet
+```
+
+也可以把自有数据按以下文件名放到这里（或修改 `挖掘库/因子分析/数据与引擎.py` 中的路径）。
 
 | 文件 | 必需 | 说明 |
 |---|---|---|
@@ -18,4 +39,4 @@
 - 时序预测：T 日因子值 → T+1 收益；
 - 数据文件名、字段名和连接键需与 `数据资料/数据说明/特征字典.md` 一致。
 
-详细字段说明见 `数据资料/数据说明/`。原始数据受上游数据条款约束，不随本仓库分发。
+详细字段说明见 `数据资料/数据说明/`。原始数据受上游数据条款约束，仅限研究与教育使用。
