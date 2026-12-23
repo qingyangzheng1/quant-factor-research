@@ -1,0 +1,13 @@
+{
+ "name": "时序—流动性类—TWAP行业偏离",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "IndNeutralize(Neg(S_DQ_TWAP_ADJ))",
+ "explain": "行业中性化(-TWAP(后复权))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 9.974405588539236
+}

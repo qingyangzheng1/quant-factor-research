@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261127-0526-01",
+ "type": "ts",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Sub(Mul(Delta(EMA(TS_Sum(EMA(TS_Sum(Sign(Min(midin_num, S_DQ_VWAP)), 96), 105), 96), 105), 231), Neg(smallin_amt)), TotalASMV)",
+ "explain": "((231日变化(105日指数均值(96日求和(105日指数均值(96日求和(符号(最小(中单流入笔数, VWAP))))))) * -小单流入金额) - A股总市值)",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 17.083133469875285
+}

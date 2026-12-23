@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261127-0019-01",
+ "type": "ts",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Sub(Add(DilutedEPS, S_DQ_TWAP), SurplusReserveFund)",
+ "explain": "((稀释每股收益 + TWAP) - 盈余公积)",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": null
+}

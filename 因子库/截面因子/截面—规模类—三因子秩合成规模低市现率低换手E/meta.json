@@ -1,0 +1,13 @@
+{
+ "name": "截面—规模类—三因子秩合成规模低市现率低换手E",
+ "type": "cs",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "EMA(Add(Add(CS_Rank(Neg(Log(TotalASMV))), CS_Rank(Neg(PCFTTM))), CS_Rank(Neg(TS_Mean(S_DQ_TURNOVER_RATE, 250)))), 20)",
+ "explain": "20日指数均值(((截面排名(-(ln(A股总市值))) + 截面排名(-市现率TTM)) + 截面排名(-(250日均值(换手率)))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.491098940633236
+}

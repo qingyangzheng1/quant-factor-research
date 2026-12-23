@@ -1,0 +1,13 @@
+{
+ "name": "时序—波动类—股价距一年低点",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(S_DQ_CLOSE_ADJ, TS_Min(S_DQ_LOW_ADJ, 250)))",
+ "explain": "-((收盘价(后复权) / 250日最小(最低价(后复权))))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.565672090468567
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261124-2237-01",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Min(Sub(-1, PCF), Mul(Sign(Abs(midout_num)), PCF))",
+ "explain": "最小((-1 - 市现率), (符号(|中单流出笔数|) * 市现率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 15.109859485647972
+}

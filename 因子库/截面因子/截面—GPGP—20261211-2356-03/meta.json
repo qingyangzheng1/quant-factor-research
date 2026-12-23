@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261211-2356-03",
+ "type": "cs",
+ "style": "现金流",
+ "source": "符号回归",
+ "formula": "Neg(Mul(bigin_amt, NetOperateCashFlow_ttm))",
+ "explain": "-((大单流入金额 * 经营现金流净额(TTM)))",
+ "model": "现金流因子：经营现金流质量高的公司盈利更可持续，应享溢价。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.44068158667023
+}

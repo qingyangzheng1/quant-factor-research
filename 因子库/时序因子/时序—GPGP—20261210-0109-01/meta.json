@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261210-0109-01",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Max(S_DQ_LOW, PCFTTM)",
+ "explain": "最大(最低价(不复权), 市现率TTM)",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.3498130453522728
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261127-0526-02",
+ "type": "ts",
+ "style": "规模",
+ "source": "符号回归",
+ "formula": "Delta(NegotiableMV, 158)",
+ "explain": "158日变化(流通市值)",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.3265214972434891
+}

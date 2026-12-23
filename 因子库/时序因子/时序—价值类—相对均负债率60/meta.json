@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值类—相对均负债率60",
+ "type": "ts",
+ "style": "杠杆",
+ "source": "传统挖掘",
+ "formula": "SafeDiv(DebtToAssetValue1, TS_Mean(DebtToAssetValue1, 60))",
+ "explain": "(资产负债率 / 60日均值(资产负债率))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.095976923352602
+}

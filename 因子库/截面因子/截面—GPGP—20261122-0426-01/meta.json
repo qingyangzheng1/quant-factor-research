@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261122-0426-01",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Mul(TS_Mean(smallout_vol, 28), Min(Neg(NAPS), -1))",
+ "explain": "(28日均值(小单流出量) * 最小(-每股净资产, -1))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.976174233659682
+}

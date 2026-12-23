@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261207-0417-05",
+ "type": "cs",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "Neg(Min(FloatShare, S_DQ_TURNOVER_RATE))",
+ "explain": "-(最小(流通股本, 换手率))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 19.885432459307168
+}

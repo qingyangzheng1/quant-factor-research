@@ -1,0 +1,13 @@
+{
+ "name": "截面—流动性类—换手率短长比",
+ "type": "cs",
+ "style": "流动性",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(TS_Mean(S_DQ_TURNOVER_RATE, 5), TS_Mean(S_DQ_TURNOVER_RATE, 120)))",
+ "explain": "-((5日均值(换手率) / 120日均值(换手率)))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 9.784322275587122
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—价差类—价差EMA5市净率20日收益",
+ "type": "cs",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "EMA(Sub(CS_Rank(Neg(PB)), CS_Rank(SafeDiv(Sub(S_DQ_CLOSE_ADJ, Delay(S_DQ_CLOSE_ADJ, 20)), Delay(S_DQ_CLOSE_ADJ, 20)))), 5)",
+ "explain": "5日指数均值((截面排名(-市净率) - 截面排名(((收盘价(后复权) - 20日前(收盘价(后复权))) / 20日前(收盘价(后复权))))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.108703252554733
+}

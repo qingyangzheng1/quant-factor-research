@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261119-2252-03",
+ "type": "ts",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Mul(TS_Max(midin_num, 176), Mul(Log(superin_amt), Max(TS_Min(TS_Min(bigin_amt, 146), 92), TS_Rank(superin_amt, 161))))",
+ "explain": "(176日最大(中单流入笔数) * (ln(超大单流入金额) * 最大(92日最小(146日最小(大单流入金额)), 161日排名(超大单流入金额))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.7601632114908683
+}

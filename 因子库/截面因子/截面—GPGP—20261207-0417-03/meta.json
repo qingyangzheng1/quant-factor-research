@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261207-0417-03",
+ "type": "cs",
+ "style": "规模",
+ "source": "符号回归",
+ "formula": "EMA(Sub(Min(Min(TS_Std(FloatShare, 111), Abs(EMA(NegotiableMV, 219))), Abs(EMA(NegotiableMV, 219))), Min(TotalShares, S_DQ_VOLUME)), 129)",
+ "explain": "129日指数均值((最小(最小(111日标准差(流通股本), |219日指数均值(流通市值)|), |219日指数均值(流通市值)|) - 最小(总股本, 成交量)))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.857141507797502
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261210-0432-09",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "EMA(Delta(Delta(Add(ROE, ROECut), 193), 144), 224)",
+ "explain": "224日指数均值(144日变化(193日变化((净资产收益率 + 扣非净资产收益率))))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.347949173303618
+}

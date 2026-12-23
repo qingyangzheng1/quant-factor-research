@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261122-0654-02",
+ "type": "cs",
+ "style": "现金流",
+ "source": "符号回归",
+ "formula": "Add(EMA(TS_Max(NonRecurringProfitLoss_q, 70), 127), Neg(midout_amt))",
+ "explain": "(127日指数均值(70日最大(非经常性损益(单季))) + -中单流出金额)",
+ "model": "现金流因子：经营现金流质量高的公司盈利更可持续，应享溢价。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 18.60451409717229
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—流动性类—均价行业偏离",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "IndNeutralize(Neg(S_DQ_VWAP))",
+ "explain": "行业中性化(-VWAP)",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 9.886753675339044
+}

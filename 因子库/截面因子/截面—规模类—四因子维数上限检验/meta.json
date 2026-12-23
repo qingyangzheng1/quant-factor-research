@@ -1,0 +1,13 @@
+{
+ "name": "截面—规模类—四因子维数上限检验",
+ "type": "cs",
+ "style": "质量",
+ "source": "传统挖掘",
+ "formula": "EMA(Add(Add(Add(CS_Rank(Neg(Log(NegotiableMV))), CS_Rank(SafeDiv(RAndD_ttm, TotalAssets))), CS_Rank(SafeDiv(NetOperateCashFlow_ttm, NetProfit_ttm))), CS_Rank(Neg(PB))), 20)",
+ "explain": "20日指数均值((((截面排名(-(ln(流通市值))) + 截面排名((研发费用(TTM) / 资产总计))) + 截面排名((经营现金流净额(TTM) / 净利润(TTM)))) + 截面排名(-市净率)))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.527667333360512
+}

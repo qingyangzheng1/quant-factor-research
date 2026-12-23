@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261118-1724-03",
+ "type": "ts",
+ "style": "波动",
+ "source": "符号回归",
+ "formula": "TS_Sum(Add(max_run_up_30min, max_dd_30min), 244)",
+ "explain": "244日求和((30分钟最大涨幅 + 30分钟最大回撤))",
+ "model": "低波动异象：低波动、低回撤的股票风险调整后表现更优。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.0433380712843325
+}

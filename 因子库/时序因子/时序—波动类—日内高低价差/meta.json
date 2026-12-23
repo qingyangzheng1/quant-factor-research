@@ -1,0 +1,13 @@
+{
+ "name": "时序—波动类—日内高低价差",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(Sub(S_DQ_HIGH_ADJ, S_DQ_LOW_ADJ), S_DQ_CLOSE_ADJ))",
+ "explain": "-(((最高价(后复权) - 最低价(后复权)) / 收盘价(后复权)))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 3.8927441128809646
+}

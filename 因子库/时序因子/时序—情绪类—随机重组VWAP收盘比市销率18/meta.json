@@ -1,0 +1,13 @@
+{
+ "name": "时序—情绪类—随机重组VWAP收盘比市销率18",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Sub(TS_Rank(SafeDiv(S_DQ_VWAP_ADJ, S_DQ_CLOSE_ADJ), 180), TS_Rank(PS, 120))",
+ "explain": "(180日排名((均价(后复权) / 收盘价(后复权))) - 120日排名(市销率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.489783882986101
+}

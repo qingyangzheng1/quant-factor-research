@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261206-0139-05",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "EMA(TS_Std(PE, 68), 242)",
+ "explain": "242日指数均值(68日标准差(市盈率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.020942724470459
+}

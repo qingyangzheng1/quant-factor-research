@@ -1,0 +1,13 @@
+{
+ "name": "时序—流动性类—VR量比",
+ "type": "ts",
+ "style": "流动性",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(TS_Sum(Mul(Max(Sign(Sub(S_DQ_CLOSE_ADJ, Delay(S_DQ_CLOSE_ADJ, 1))), 0), S_DQ_VOLUME), 26), TS_Sum(Mul(Max(Neg(Sign(Sub(S_DQ_CLOSE_ADJ, Delay(S_DQ_CLOSE_ADJ, 1)))), 0), S_DQ_VOLUME), 26)))",
+ "explain": "-((26日求和((最大(符号((收盘价(后复权) - 1日前(收盘价(后复权)))), 0) * 成交量)) / 26日求和((最大(-(符号((收盘价(后复权) - 1日前(收盘价(后复权))))), 0) * 成交量))))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.087242778719221
+}

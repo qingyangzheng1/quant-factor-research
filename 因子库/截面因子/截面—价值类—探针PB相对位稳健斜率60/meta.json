@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值类—探针PB相对位稳健斜率60",
+ "type": "cs",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "TS_TheilSenSlope(Neg(SafeDiv(PB, TS_Mean(PB, 250))), 60)",
+ "explain": "60日Theil-Sen斜率(-((市净率 / 250日均值(市净率))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 13.079831246929169
+}

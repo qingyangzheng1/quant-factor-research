@@ -1,0 +1,13 @@
+{
+ "name": "截面—Alpha101类—Alpha040",
+ "type": "cs",
+ "style": "流动性",
+ "source": "传统挖掘",
+ "formula": "Mul(Mul(Neg(1), CS_Rank(TS_Std(S_DQ_HIGH_ADJ, 10))), Corr(S_DQ_HIGH_ADJ, S_DQ_VOLUME, 10))",
+ "explain": "((-1 * 截面排名(10日标准差(最高价(后复权)))) * 10日相关(最高价(后复权), 成交量))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 90,
+ "score": 5.9758673733532435
+}

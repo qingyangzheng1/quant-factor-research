@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261118-0636-01",
+ "type": "cs",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "Max(EMA(amihud_5d_30min, 13), TS_Product(midin_amt, 149))",
+ "explain": "最大(13日指数均值(30分钟Amihud非流动性(5日)), 149日累乘(中单流入金额))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 23.565505126410393
+}

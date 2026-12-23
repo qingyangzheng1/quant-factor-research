@@ -1,0 +1,13 @@
+{
+ "name": "时序—情绪类—随机重组日内收益换手率12025",
+ "type": "ts",
+ "style": "流动性",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(TS_Mean(Sub(SafeDiv(S_DQ_CLOSE_ADJ, S_DQ_OPEN_ADJ), 1), 120), TS_Mean(S_DQ_TURNOVER_RATE, 250)))",
+ "explain": "-((120日均值(((收盘价(后复权) / 开盘价(后复权)) - 1)) / 250日均值(换手率)))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.008465943711068
+}

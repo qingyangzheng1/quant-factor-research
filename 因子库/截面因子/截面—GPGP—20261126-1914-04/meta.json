@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261126-1914-04",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Mul(Neg(Max(midin_vol, TS_Std(TS_Std(TS_Mean(TS_Mean(Delay(Sub(smallin_amt, superout_amt), 49), 46), 9), 196), 196))), TS_Std(TS_Skew(SafeDiv(bigout_amt, bigin_vol), 190), 196))",
+ "explain": "(-(最大(中单流入量, 196日标准差(196日标准差(9日均值(46日均值(49日前((小单流入金额 - 超大单流出金额)))))))) * 196日标准差(190日偏度((大单流出金额 / 大单流入量))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.319754968716682
+}

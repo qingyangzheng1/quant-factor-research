@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261211-0616-01",
+ "type": "cs",
+ "style": "现金流",
+ "source": "符号回归",
+ "formula": "Neg(Add(OperatingExpense_q, TS_Std(NetFinanceCashFlow, 236)))",
+ "explain": "-((销售费用(单季) + 236日标准差(筹资现金流净额)))",
+ "model": "现金流因子：经营现金流质量高的公司盈利更可持续，应享溢价。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.893566901880987
+}

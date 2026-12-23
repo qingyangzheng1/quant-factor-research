@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261209-2350-04",
+ "type": "ts",
+ "style": "波动",
+ "source": "符号回归",
+ "formula": "Max(EMA(Abs(high_low_time_diff_30min), 22), Log(range_cv_30min))",
+ "explain": "最大(22日指数均值(|30分钟高低点时间差|), ln(30分钟振幅变异系数))",
+ "model": "低波动异象：低波动、低回撤的股票风险调整后表现更优。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.60617253468596
+}

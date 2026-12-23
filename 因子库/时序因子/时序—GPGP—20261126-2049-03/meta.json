@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261126-2049-03",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "SafeDiv(TS_Mean(TS_Mean(PS, 96), 96), Max(S_DQ_HIGH, -1))",
+ "explain": "(96日均值(96日均值(市销率)) / 最大(最高价(不复权), -1))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 12.261260243956013
+}

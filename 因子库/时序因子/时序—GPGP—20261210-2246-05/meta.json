@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261210-2246-05",
+ "type": "ts",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "Delta(Delta(EMA(amihud_5d_30min, 149), 22), 58)",
+ "explain": "58日变化(22日变化(149日指数均值(30分钟Amihud非流动性(5日))))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": null
+}

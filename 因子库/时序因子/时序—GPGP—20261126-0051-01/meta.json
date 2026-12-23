@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261126-0051-01",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Min(Neg(Log(S_DQ_TWAP)), Mul(PCFTTM, S_DQ_CLOSE))",
+ "explain": "最小(-(ln(TWAP)), (市现率TTM * 收盘价(不复权)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 17.77532968313896
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值类—经营现金流总市值分位减PB分位现",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Sub(TS_Rank(SafeDiv(NetOperateCashFlow_ttm, TotalASMV), 750), TS_Rank(PB, 750))",
+ "explain": "(750日排名((经营现金流净额(TTM) / A股总市值)) - 750日排名(市净率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.771073093150976
+}

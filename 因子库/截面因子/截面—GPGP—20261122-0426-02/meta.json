@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261122-0426-02",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Neg(Add(Sub(TS_Sum(smallout_vol, 188), EMA(Sub(TS_Sum(smallout_vol, 188), Min(S_DQ_LOW, NAPS)), 118)), Delay(TS_Mean(NetProfit_q, 73), 120)))",
+ "explain": "-(((188日求和(小单流出量) - 118日指数均值((188日求和(小单流出量) - 最小(最低价(不复权), 每股净资产)))) + 120日前(73日均值(净利润(单季)))))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.26423434649931
+}

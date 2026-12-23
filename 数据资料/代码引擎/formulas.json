@@ -1,0 +1,8 @@
+{
+  "f_close_gap": {
+    "formula": "SafeDiv(Sub(close, Delay(open, 1)), TS_Mean(high, 20))",
+    "factor_owner": "demo",
+    "type": "ts",
+    "model": ""
+  }
+}

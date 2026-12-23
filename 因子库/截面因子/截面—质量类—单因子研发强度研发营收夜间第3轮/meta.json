@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量类—单因子研发强度研发营收夜间第3轮",
+ "type": "cs",
+ "style": "质量",
+ "source": "传统挖掘",
+ "formula": "CS_Rank(SafeDiv(RAndD_ttm, TotalOperatingRevenue_ttm))",
+ "explain": "截面排名((研发费用(TTM) / 营业总收入(TTM)))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 12.747226703592444
+}

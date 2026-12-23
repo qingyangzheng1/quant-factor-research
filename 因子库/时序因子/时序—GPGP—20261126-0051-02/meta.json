@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261126-0051-02",
+ "type": "ts",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Mul(Log(S_DQ_TWAP), TS_Max(TS_Rank(TS_Max(Add(Abs(Add(PEG, TotalShareholderEquity)), Add(Abs(superin_amt), TS_Rank(TotalProfit, 28))), 41), 83), 41))",
+ "explain": "(ln(TWAP) * 41日最大(83日排名(41日最大((|(PEG + 股东权益合计)| + (|超大单流入金额| + 28日排名(利润总额)))))))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.7684875766138215
+}

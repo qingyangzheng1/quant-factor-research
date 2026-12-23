@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+*.log
+
+# Raw data is not distributed with the repository
+数据资料/原始数据/*.parquet
+数据资料/原始数据/**/*.parquet
+
+# Local mining outputs
+挖掘库/结果/

@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261127-0332-07",
+ "type": "ts",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "Mul(Sub(TS_Max(Delta(Min(S_DQ_VOLUME, mainin_amt), 148), 130), Delay(NegotiableMV, 208)), TS_Sum(Sub(Sub(S_DQ_AMOUNT, S_DQ_AMOUNT), Neg(midin_num)), 189))",
+ "explain": "((130日最大(148日变化(最小(成交量, 主力流入金额))) - 208日前(流通市值)) * 189日求和(((成交额 - 成交额) - -中单流入笔数)))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.912351037345275
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261127-0057-04",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Sub(Delay(SafeDiv(Sign(PCFTTM), Add(TotalCurrentAssets, NPParentCompanyOwners)), 74), Min(DilutedEPS, PEG))",
+ "explain": "(74日前((符号(市现率TTM) / (流动资产合计 + 归母净利润))) - 最小(稀释每股收益, PEG))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.395213605918253
+}

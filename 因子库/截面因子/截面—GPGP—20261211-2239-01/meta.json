@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261211-2239-01",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Mul(Sub(superin_amt, bigin_amt), bigin_amt)",
+ "explain": "((超大单流入金额 - 大单流入金额) * 大单流入金额)",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 13.21531328810714
+}

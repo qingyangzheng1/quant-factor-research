@@ -1,0 +1,13 @@
+{
+ "name": "时序—情绪类—随机重组日内收益日波动75025",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(TS_Mean(Sub(SafeDiv(S_DQ_CLOSE_ADJ, S_DQ_OPEN_ADJ), 1), 750), TS_Mean(TS_Std(S_DQ_RETURN_ADJ, 20), 250)))",
+ "explain": "-((750日均值(((收盘价(后复权) / 开盘价(后复权)) - 1)) / 250日均值(20日标准差(日收益率(后复权)))))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.378662987985424
+}

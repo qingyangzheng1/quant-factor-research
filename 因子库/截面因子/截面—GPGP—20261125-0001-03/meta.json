@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261125-0001-03",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "TS_Min(Sub(Sub(Delay(TS_Mean(S_DQ_RETURN, 24), 210), TS_Rank(TS_Std(midout_num, 94), 154)), TS_Rank(TS_Std(midout_num, 94), 154)), 25)",
+ "explain": "25日最小(((210日前(24日均值(日收益率)) - 154日排名(94日标准差(中单流出笔数))) - 154日排名(94日标准差(中单流出笔数))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.151266733043261
+}

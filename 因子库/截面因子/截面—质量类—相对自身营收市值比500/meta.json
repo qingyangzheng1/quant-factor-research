@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量类—相对自身营收市值比500",
+ "type": "cs",
+ "style": "规模",
+ "source": "传统挖掘",
+ "formula": "CS_Rank(SafeDiv(SafeDiv(OperatingRevenue_ttm, TotalASMV), TS_Mean(SafeDiv(OperatingRevenue_ttm, TotalASMV), 500)))",
+ "explain": "截面排名(((营业收入(TTM) / A股总市值) / 500日均值((营业收入(TTM) / A股总市值))))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.081200713121799
+}

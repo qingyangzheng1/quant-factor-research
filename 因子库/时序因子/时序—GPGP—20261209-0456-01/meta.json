@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261209-0456-01",
+ "type": "ts",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Sub(Sub(Add(Min(superout_amt, superout_amt), TotalASMV), EMA(Delay(Add(Min(superout_amt, superout_amt), TotalASMV), 73), 142)), Delay(TS_Mean(EMA(Delta(smallin_amt, 236), 142), 218), 73))",
+ "explain": "(((最小(超大单流出金额, 超大单流出金额) + A股总市值) - 142日指数均值(73日前((最小(超大单流出金额, 超大单流出金额) + A股总市值)))) - 73日前(218日均值(142日指数均值(236日变化(小单流入金额)))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.7985771644199953
+}

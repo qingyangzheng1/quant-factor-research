@@ -1,0 +1,13 @@
+{
+ "name": "截面—规模类—换手三腿市值结构DL20换手规模",
+ "type": "cs",
+ "style": "规模",
+ "source": "传统挖掘",
+ "formula": "Add(Add(CS_Rank(DecayLinear(Neg(S_DQ_TURNOVER_RATE), 20)), CS_Rank(Neg(Log(TotalASMV)))), CS_Rank(Sub(CS_Rank(Log(NegotiableMV)), CS_Rank(Log(TotalASMV)))))",
+ "explain": "((截面排名(20日线性衰减(-换手率)) + 截面排名(-(ln(A股总市值)))) + 截面排名((截面排名(ln(流通市值)) - 截面排名(ln(A股总市值)))))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.844629230805353
+}

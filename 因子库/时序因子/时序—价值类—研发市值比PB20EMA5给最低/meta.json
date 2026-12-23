@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值类—研发市值比PB20EMA5给最低",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "EMA(SafeDiv(SafeDiv(TS_Mean(RAndD_ttm, 250), TS_Mean(TotalASMV, 250)), TS_Mean(PB, 20)), 5)",
+ "explain": "5日指数均值(((250日均值(研发费用(TTM)) / 250日均值(A股总市值)) / 20日均值(市净率)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 18.79871536471262
+}

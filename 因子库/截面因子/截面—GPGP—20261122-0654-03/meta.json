@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261122-0654-03",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "TS_Mean(TS_Rank(Neg(bigin_amt), 153), 12)",
+ "explain": "12日均值(153日排名(-大单流入金额))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 12.354434309102638
+}

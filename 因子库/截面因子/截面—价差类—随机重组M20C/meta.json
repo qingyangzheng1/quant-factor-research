@@ -1,0 +1,13 @@
+{
+ "name": "截面—价差类—随机重组M20C",
+ "type": "cs",
+ "style": "规模",
+ "source": "传统挖掘",
+ "formula": "Sub(CS_Rank(TS_Mean(Neg(Log(TotalASMV)), 20)), CS_Rank(ROE))",
+ "explain": "(截面排名(20日均值(-(ln(A股总市值)))) - 截面排名(净资产收益率))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.457596465211491
+}

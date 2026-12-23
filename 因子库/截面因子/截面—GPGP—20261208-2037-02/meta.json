@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261208-2037-02",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Neg(Mul(SafeDiv(Mul(bigin_num, NegotiableMV), TS_Std(midin_num, 124)), Max(Add(Delta(mainout_vol, 160), Delay(zero_volume_share_30min, 22)), TS_Max(vol_close_share_60min, 8))))",
+ "explain": "-((((大单流入笔数 * 流通市值) / 124日标准差(中单流入笔数)) * 最大((160日变化(主力流出量) + 22日前(30分钟零成交量占比)), 8日最大(60分钟成交量收盘占比))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.076885933253926
+}

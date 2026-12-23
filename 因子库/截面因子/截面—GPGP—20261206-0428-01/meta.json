@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261206-0428-01",
+ "type": "cs",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "Abs(SafeDiv(Sub(TS_Max(amihud_5d_30min, 250), Sub(TS_Max(amihud_5d_30min, 250), Abs(Log(TS_Mean(Add(Sub(ROECut, DebtToAssetValue1), TS_Max(PCFTTM, 64)), 37))))), Max(TotalASMV, NegotiableMV)))",
+ "explain": "|((250日最大(30分钟Amihud非流动性(5日)) - (250日最大(30分钟Amihud非流动性(5日)) - |ln(37日均值(((扣非净资产收益率 - 资产负债率) + 64日最大(市现率TTM))))|)) / 最大(A股总市值, 流通市值))|",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.661967386146117
+}

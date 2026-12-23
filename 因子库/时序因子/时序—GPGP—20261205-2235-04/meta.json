@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261205-2235-04",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "EMA(SafeDiv(TotalNonCurrentAssets, EMA(Max(S_DQ_CLOSE, EMA(TS_Mean(Neg(PCFTTM), 243), 74)), 74)), 24)",
+ "explain": "24日指数均值((非流动资产合计 / 74日指数均值(最大(收盘价(不复权), 74日指数均值(243日均值(-市现率TTM))))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 13.067084340253272
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流类—超大单笔数市值比",
+ "type": "ts",
+ "style": "规模",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(superin_num, S_DQ_NEG_MARKET_VALUE))",
+ "explain": "-((超大单流入笔数 / 流通市值))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.8313119803622575
+}

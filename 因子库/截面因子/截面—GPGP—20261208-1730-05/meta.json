@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261208-1730-05",
+ "type": "cs",
+ "style": "规模",
+ "source": "符号回归",
+ "formula": "SafeDiv(Delay(FloatShare, 105), TotalASMV)",
+ "explain": "(105日前(流通股本) / A股总市值)",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.080128531387562
+}

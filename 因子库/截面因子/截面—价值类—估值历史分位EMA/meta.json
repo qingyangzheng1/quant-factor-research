@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值类—估值历史分位EMA",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "EMA(Neg(TS_Rank(PSTTM, 120)), 10)",
+ "explain": "10日指数均值(-(120日排名(市销率TTM)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 12.710924245262657
+}

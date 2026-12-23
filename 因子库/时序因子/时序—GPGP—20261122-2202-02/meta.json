@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261122-2202-02",
+ "type": "ts",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "SafeDiv(mainout_vol, bigout_amt)",
+ "explain": "(主力流出量 / 大单流出金额)",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 12.269320419309308
+}

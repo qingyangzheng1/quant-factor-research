@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261210-0432-08",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Sub(TS_Sum(TS_Mean(TS_Mean(Delta(TS_Mean(TS_Mean(Delta(PB, 39), 183), 183), 39), 183), 183), 74), WROE)",
+ "explain": "(74日求和(183日均值(183日均值(39日变化(183日均值(183日均值(39日变化(市净率))))))) - 加权净资产收益率)",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.605392094737037
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—动量类—距高点历史分位",
+ "type": "ts",
+ "style": "动量",
+ "source": "传统挖掘",
+ "formula": "Neg(TS_Rank(SafeDiv(S_DQ_CLOSE_ADJ, TS_Max(S_DQ_HIGH_ADJ, 250)), 250))",
+ "explain": "-(250日排名((收盘价(后复权) / 250日最大(最高价(后复权)))))",
+ "model": "动量效应（Jegadeesh & Titman 1993）：过去相对强势的股票短期内继续跑赢。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.587370229837935
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值类—高分差换窗9060加壳EMA5",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Sub(Neg(SafeDiv(TS_Mean(PS, 5), TS_Mean(PS, 90))), EMA(Neg(SafeDiv(TS_Mean(PS, 5), TS_Mean(PS, 60))), 5))",
+ "explain": "(-((5日均值(市销率) / 90日均值(市销率))) - 5日指数均值(-((5日均值(市销率) / 60日均值(市销率)))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.980292337316307
+}

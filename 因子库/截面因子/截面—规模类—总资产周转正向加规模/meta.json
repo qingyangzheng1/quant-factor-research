@@ -1,0 +1,13 @@
+{
+ "name": "截面—规模类—总资产周转正向加规模",
+ "type": "cs",
+ "style": "杠杆",
+ "source": "传统挖掘",
+ "formula": "EMA(Add(CS_Rank(SafeDiv(TotalOperatingRevenue_ttm, TotalAssets)), CS_Rank(Neg(Log(TotalASMV)))), 20)",
+ "explain": "20日指数均值((截面排名((营业总收入(TTM) / 资产总计)) + 截面排名(-(ln(A股总市值)))))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.291598168159715
+}

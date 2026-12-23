@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261207-0821-02",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Log(SafeDiv(DividendRatioTTM, NegotiableMV))",
+ "explain": "ln((股息率TTM / 流通市值))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 9.000783784160376
+}

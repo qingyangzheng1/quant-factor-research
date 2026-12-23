@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261126-1429-03",
+ "type": "ts",
+ "style": "规模",
+ "source": "符号回归",
+ "formula": "TS_Sum(TS_Rank(TotalASMV, 15), 204)",
+ "explain": "204日求和(15日排名(A股总市值))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 2.7698945017727756
+}

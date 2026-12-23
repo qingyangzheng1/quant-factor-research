@@ -1,0 +1,13 @@
+{
+ "name": "时序—波动类—高价熵比价",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "SafeDiv(TS_PermutationEntropy(S_DQ_HIGH_ADJ, 60), S_DQ_CLOSE)",
+ "explain": "(60日排列熵(最高价(后复权)) / 收盘价(不复权))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 21.661841137777778
+}

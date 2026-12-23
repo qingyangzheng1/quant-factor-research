@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261212-0139-01",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Add(Delay(TS_Std(TS_Std(Max(midin_amt, mainout_amt), 144), 237), 5), Sub(Neg(bigin_amt), TS_Sum(TS_Rank(Add(bigin_num, smallin_amt), 232), 210)))",
+ "explain": "(5日前(237日标准差(144日标准差(最大(中单流入金额, 主力流出金额)))) + (-大单流入金额 - 210日求和(232日排名((大单流入笔数 + 小单流入金额)))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 17.31619269443701
+}

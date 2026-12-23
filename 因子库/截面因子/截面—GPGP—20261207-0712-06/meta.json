@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261207-0712-06",
+ "type": "cs",
+ "style": "规模",
+ "source": "符号回归",
+ "formula": "TS_Min(Sub(TS_ArgMin(TotalASMV, 49), Delta(S_DQ_RETURN, 11)), 79)",
+ "explain": "79日最小((49日最小值位置(A股总市值) - 11日变化(日收益率)))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.898280216039482
+}

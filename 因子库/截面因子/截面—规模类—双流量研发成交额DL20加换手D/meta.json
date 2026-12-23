@@ -1,0 +1,13 @@
+{
+ "name": "截面—规模类—双流量研发成交额DL20加换手D",
+ "type": "cs",
+ "style": "流动性",
+ "source": "传统挖掘",
+ "formula": "Add(Add(CS_Rank(DecayLinear(Neg(S_DQ_AMOUNT), 20)), CS_Rank(DecayLinear(Neg(S_DQ_TURNOVER_RATE), 20))), CS_Rank(SafeDiv(RAndD_ttm, TotalAssets)))",
+ "explain": "((截面排名(20日线性衰减(-成交额)) + 截面排名(20日线性衰减(-换手率))) + 截面排名((研发费用(TTM) / 资产总计)))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 18.572392864363614
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261126-1514-01",
+ "type": "cs",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "Neg(Mul(TS_Min(TS_ArgMax(abn_volume_cv20_60min, 153), 25), smallin_amt))",
+ "explain": "-((25日最小(153日最大值位置(60分钟异常成交量变异系数(20日))) * 小单流入金额))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.501220840866345
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261119-1653-01",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Neg(Mul(PS, Max(Mul(PS, Max(Delta(Mul(PB, midin_amt), 106), TS_Min(midin_amt, 52))), sign_flip_rate_5d_30min)))",
+ "explain": "-((市销率 * 最大((市销率 * 最大(106日变化((市净率 * 中单流入金额)), 52日最小(中单流入金额))), 30分钟收益符号翻转率(5日))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 21.17309173569937
+}

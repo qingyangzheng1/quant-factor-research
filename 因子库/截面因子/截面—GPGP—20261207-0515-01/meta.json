@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261207-0515-01",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Neg(Add(Max(PB, WROE), Delay(TS_Mean(WROE, 73), 120)))",
+ "explain": "-((最大(市净率, 加权净资产收益率) + 120日前(73日均值(加权净资产收益率))))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.255527485551855
+}

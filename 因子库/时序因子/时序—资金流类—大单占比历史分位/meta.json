@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流类—大单占比历史分位",
+ "type": "ts",
+ "style": "资金流",
+ "source": "传统挖掘",
+ "formula": "Neg(TS_Rank(SafeDiv(bigin_num, Add(superin_num, smallin_num)), 250))",
+ "explain": "-(250日排名((大单流入笔数 / (超大单流入笔数 + 小单流入笔数))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 3.4594505060581735
+}

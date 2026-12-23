@@ -1,0 +1,13 @@
+{
+ "name": "时序—波动类—分位差日波动市净率500",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Sub(TS_Rank(TS_Std(S_DQ_RETURN_ADJ, 20), 500), TS_Rank(PB, 500))",
+ "explain": "(500日排名(20日标准差(日收益率(后复权))) - 500日排名(市净率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.7799153290798335
+}

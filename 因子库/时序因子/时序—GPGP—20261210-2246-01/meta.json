@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261210-2246-01",
+ "type": "ts",
+ "style": "波动",
+ "source": "符号回归",
+ "formula": "EMA(Neg(Min(parkinson_rv_60min, high_low_time_diff_30min)), 189)",
+ "explain": "189日指数均值(-(最小(60分钟Parkinson波动, 30分钟高低点时间差)))",
+ "model": "低波动异象：低波动、低回撤的股票风险调整后表现更优。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.161758477504463
+}

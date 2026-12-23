@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261121-2129-04",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Add(EMA(Delta(SafeDiv(Mul(TS_ArgMin(BasicEPS, 113), TS_Sum(S_DQ_LOW, 210)), Delay(TS_Min(midout_vol, 117), 64)), 121), 53), Neg(Log(smallout_vol)))",
+ "explain": "(53日指数均值(121日变化(((113日最小值位置(基本每股收益) * 210日求和(最低价(不复权))) / 64日前(117日最小(中单流出量))))) + -(ln(小单流出量)))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.913331104890164
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—GPGP—20261205-1824-05",
+ "type": "ts",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "TS_ArgMax(Neg(Log(SafeDiv(TS_ArgMax(Neg(Log(SafeDiv(Add(high_low_time_diff_30min, vol_open_share_30min), zero_volume_share_30min))), 29), zero_volume_share_30min))), 29)",
+ "explain": "29日最大值位置(-(ln((29日最大值位置(-(ln(((30分钟高低点时间差 + 30分钟开盘量占比) / 30分钟零成交量占比)))) / 30分钟零成交量占比))))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.0973399607514995
+}

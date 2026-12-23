@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值类—PEG小市值EMA10",
+ "type": "cs",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "EMA(Add(CS_Rank(Neg(PEG)), CS_Rank(Neg(Log(TotalASMV)))), 10)",
+ "explain": "10日指数均值((截面排名(-PEG) + 截面排名(-(ln(A股总市值)))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.189613713324721
+}

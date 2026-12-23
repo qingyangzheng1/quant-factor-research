@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261126-1514-04",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Neg(Mul(PB, Max(TS_Sum(TS_ArgMin(TS_Mean(TS_Mean(S_DQ_CLOSE, 172), 203), 194), 16), TS_Max(TS_Sum(TS_ArgMin(TS_Sum(TS_ArgMin(TS_Mean(TS_Mean(S_DQ_CLOSE, 172), 203), 194), 16), 194), 16), 246))))",
+ "explain": "-((市净率 * 最大(16日求和(194日最小值位置(203日均值(172日均值(收盘价(不复权))))), 246日最大(16日求和(194日最小值位置(16日求和(194日最小值位置(203日均值(172日均值(收盘价(不复权)))))))))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.482922647933572
+}

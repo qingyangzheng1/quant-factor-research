@@ -1,0 +1,13 @@
+{
+ "name": "时序—情绪类—分位差隔夜收益市净率500",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Sub(TS_Rank(Sub(SafeDiv(S_DQ_OPEN_ADJ, S_DQ_PRECLOSE_ADJ), 1), 500), TS_Rank(PB, 500))",
+ "explain": "(500日排名(((开盘价(后复权) / 前收盘价(后复权)) - 1)) - 500日排名(市净率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.395888833618396
+}

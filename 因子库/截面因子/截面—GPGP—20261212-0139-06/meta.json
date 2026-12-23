@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261212-0139-06",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "TS_Skew(TS_Rank(midin_num, 135), 213)",
+ "explain": "213日偏度(135日排名(中单流入笔数))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.222223319323149
+}

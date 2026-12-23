@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261207-0515-06",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Min(SafeDiv(-1, DividendRatioTTM), TS_Max(Neg(ROECut), 216))",
+ "explain": "最小((-1 / 股息率TTM), 216日最大(-扣非净资产收益率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.000784291676243
+}

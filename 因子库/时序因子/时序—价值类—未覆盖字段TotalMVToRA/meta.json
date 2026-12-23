@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值类—未覆盖字段TotalMVToRA",
+ "type": "ts",
+ "style": "规模",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(TotalMVToRANDD, TS_Mean(TotalMVToRANDD, 750)))",
+ "explain": "-((总市值/研发支出 / 750日均值(总市值/研发支出)))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 15.93693228964238
+}

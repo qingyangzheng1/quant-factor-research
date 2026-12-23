@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261121-2221-01",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Neg(Sub(S_DQ_PRECLOSE_ADJ, TS_Min(TS_Skew(mainnetin_amt, 151), 161)))",
+ "explain": "-((前收盘价(后复权) - 161日最小(151日偏度(主力净流入金额))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.457928196933635
+}

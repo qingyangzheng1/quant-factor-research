@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261121-2352-01",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Min(Min(EMA(TotalShareholderEquity, 71), Neg(TS_Product(TS_Std(Neg(NAPS), 246), 54))), Neg(midin_vol))",
+ "explain": "最小(最小(71日指数均值(股东权益合计), -(54日累乘(246日标准差(-每股净资产)))), -中单流入量)",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.57883084435983
+}

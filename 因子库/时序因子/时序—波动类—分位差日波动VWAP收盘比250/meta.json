@@ -1,0 +1,13 @@
+{
+ "name": "时序—波动类—分位差日波动VWAP收盘比250",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "Neg(Sub(TS_Rank(TS_Std(S_DQ_RETURN_ADJ, 20), 250), TS_Rank(SafeDiv(S_DQ_VWAP_ADJ, S_DQ_CLOSE_ADJ), 250)))",
+ "explain": "-((250日排名(20日标准差(日收益率(后复权))) - 250日排名((均价(后复权) / 收盘价(后复权)))))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 3.4734747489660265
+}

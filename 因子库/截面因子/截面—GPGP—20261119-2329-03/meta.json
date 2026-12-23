@@ -1,0 +1,13 @@
+{
+ "name": "截面—GPGP—20261119-2329-03",
+ "type": "cs",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "Mul(TS_Sum(roll_spread_20d_30min, 73), amihud_5d_30min)",
+ "explain": "(73日求和(30分钟Roll价差(20日)) * 30分钟Amihud非流动性(5日))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.385042896629267
+}

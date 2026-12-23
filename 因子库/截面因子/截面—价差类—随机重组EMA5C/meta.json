@@ -1,0 +1,13 @@
+{
+ "name": "截面—价差类—随机重组EMA5C",
+ "type": "cs",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Sub(CS_Rank(EMA(Neg(PB), 5)), CS_Rank(SafeDiv(1, PE)))",
+ "explain": "(截面排名(5日指数均值(-市净率)) - 截面排名((1 / 市盈率)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.0733534427899265
+}
