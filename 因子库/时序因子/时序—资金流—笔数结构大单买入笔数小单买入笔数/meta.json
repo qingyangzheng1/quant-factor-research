@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流—笔数结构大单买入笔数小单买入笔数",
+ "type": "ts",
+ "style": "资金流",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(TS_Mean(bigin_num, 20), TS_Mean(smallin_num, 20)))",
+ "explain": "-((20日均值(大单流入笔数) / 20日均值(小单流入笔数)))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.486754155507256
+}

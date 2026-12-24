@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—20261205-2235-02",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Abs(Mul(Neg(S_DQ_CLOSE), Sub(Delay(S_DQ_TWAP, 131), Min(-1, PEG))))",
+ "explain": "|(-收盘价(不复权) * (131日前(TWAP) - 最小(-1, PEG)))|",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.4404308974865732
+}

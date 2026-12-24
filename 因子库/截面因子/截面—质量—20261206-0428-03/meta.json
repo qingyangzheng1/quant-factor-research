@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量—20261206-0428-03",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Min(Delta(Neg(Delay(ROECut, 114)), 222), Delta(Add(TS_Min(ROE, 35), Sub(0, NegotiableMV)), 129))",
+ "explain": "最小(222日变化(-(114日前(扣非净资产收益率))), 129日变化((35日最小(净资产收益率) + (0 - 流通市值))))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 9.037442595745773
+}

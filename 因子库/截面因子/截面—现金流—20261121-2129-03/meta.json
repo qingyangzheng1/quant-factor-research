@@ -1,0 +1,13 @@
+{
+ "name": "截面—现金流—20261121-2129-03",
+ "type": "cs",
+ "style": "现金流",
+ "source": "符号回归",
+ "formula": "Mul(Add(Log(Abs(rv_peak_time_30min)), Mul(Mul(EndPeriodCashEquivalent, OperatingTaxSurcharges), midout_num)), Min(-1, tail_mom_d5_60min))",
+ "explain": "((ln(|30分钟波动峰值时间|) + ((期末现金及现金等价物 * 税金及附加) * 中单流出笔数)) * 最小(-1, 60分钟尾部动量(5日)))",
+ "model": "现金流因子：经营现金流质量高的公司盈利更可持续，应享溢价。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.883309671090077
+}

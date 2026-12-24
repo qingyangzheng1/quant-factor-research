@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—三优PSTTM5比90减负债率7",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Sub(Neg(SafeDiv(TS_Mean(PSTTM, 5), TS_Mean(PSTTM, 90))), Neg(SafeDiv(DebtToAssetValue1, TS_Mean(DebtToAssetValue1, 750))))",
+ "explain": "(-((5日均值(市销率TTM) / 90日均值(市销率TTM))) - -((资产负债率 / 750日均值(资产负债率))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 15.76168503271224
+}

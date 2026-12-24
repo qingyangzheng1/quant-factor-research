@@ -1,0 +1,13 @@
+{
+ "name": "时序—质量—20261127-0019-04",
+ "type": "ts",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "SafeDiv(-1, SafeDiv(-1, Add(TS_Max(TS_Max(TS_ArgMax(TotalProfit, 44), 148), 148), TS_Sum(S_DQ_RETURN, 170))))",
+ "explain": "(-1 / (-1 / (148日最大(148日最大(44日最大值位置(利润总额))) + 170日求和(日收益率))))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 2.8681730087964428
+}

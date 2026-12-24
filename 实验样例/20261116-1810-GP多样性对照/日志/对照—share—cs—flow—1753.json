@@ -1,0 +1,23 @@
+{
+ "method": "genetic_programming",
+ "mode": "cs",
+ "scorer": "score_cs",
+ "universe": "all_market_5026",
+ "args": {
+  "pop": 30,
+  "gens": 10,
+  "seed": 11,
+  "rounds": 1,
+  "mode": "cs",
+  "keeper": 6.0,
+  "fields": "flow"
+ },
+ "n_expr": 1,
+ "n_families": 1,
+ "results": [
+  {
+   "score": 24.47,
+   "len": 14
+  }
+ ]
+}

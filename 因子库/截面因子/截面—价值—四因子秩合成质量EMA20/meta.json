@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—四因子秩合成质量EMA20",
+ "type": "cs",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "EMA(Add(Add(CS_Rank(Neg(PB)), CS_Rank(DividendRatioTTM)), Add(CS_Rank(OperatingProfitMargin), CS_Rank(Neg(Log(TotalASMV))))), 20)",
+ "explain": "20日指数均值(((截面排名(-市净率) + 截面排名(股息率TTM)) + (截面排名(营业利润率) + 截面排名(-(ln(A股总市值))))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 13.072385635816405
+}

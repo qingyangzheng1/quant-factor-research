@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流—大单成交占比",
+ "type": "ts",
+ "style": "资金流",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(Add(bigin_amt, bigout_amt), S_DQ_AMOUNT))",
+ "explain": "-(((大单流入金额 + 大单流出金额) / 成交额))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 4.037460495967115
+}

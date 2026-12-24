@@ -1,0 +1,13 @@
+{
+ "name": "时序—流动性—20261117-1720-01",
+ "type": "ts",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "Mul(Sign(zero_volume_share_30min), Add(TS_Std(Mul(roll_spread_20d_30min, TS_ArgMax(TS_Sum(Min(relvol_seasonal20_30min, -1), 104), 115)), 109), TS_Sum(Min(relvol_seasonal20_30min, -1), 104)))",
+ "explain": "(符号(30分钟零成交量占比) * (109日标准差((30分钟Roll价差(20日) * 115日最大值位置(104日求和(最小(30分钟相对成交量(20日季节调整), -1))))) + 104日求和(最小(30分钟相对成交量(20日季节调整), -1))))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.424207300817447
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—现金流—20261123-0257-01",
+ "type": "cs",
+ "style": "现金流",
+ "source": "符号回归",
+ "formula": "Add(Neg(NetOperateCashFlow_ttm), TS_Sum(Min(mainnetin_amt, ROE), 65))",
+ "explain": "(-经营现金流净额(TTM) + 65日求和(最小(主力净流入金额, 净资产收益率)))",
+ "model": "现金流因子：经营现金流质量高的公司盈利更可持续，应享溢价。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.125518165534084
+}

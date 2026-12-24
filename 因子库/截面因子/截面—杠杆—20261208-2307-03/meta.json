@@ -1,0 +1,13 @@
+{
+ "name": "截面—杠杆—20261208-2307-03",
+ "type": "cs",
+ "style": "杠杆",
+ "source": "符号回归",
+ "formula": "Sub(Neg(TS_ArgMin(AccountReceivable, 205)), TS_Max(Max(superin_amt, TS_Max(Max(superin_amt, TS_Std(Sub(AccountReceivable, FixedAssets), 228)), 8)), 8))",
+ "explain": "(-(205日最小值位置(应收账款)) - 8日最大(最大(超大单流入金额, 8日最大(最大(超大单流入金额, 228日标准差((应收账款 - 固定资产)))))))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.736401171584808
+}

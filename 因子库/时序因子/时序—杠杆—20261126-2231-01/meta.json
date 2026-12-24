@@ -1,0 +1,13 @@
+{
+ "name": "时序—杠杆—20261126-2231-01",
+ "type": "ts",
+ "style": "杠杆",
+ "source": "符号回归",
+ "formula": "Mul(Abs(S_DQ_HIGH), Sub(Delta(Min(IntangibleAssets, Neg(superin_amt)), 107), Add(IntangibleAssets, Add(IntangibleAssets, Max(1, mainout_amt)))))",
+ "explain": "(|最高价(不复权)| * (107日变化(最小(无形资产, -超大单流入金额)) - (无形资产 + (无形资产 + 最大(1, 主力流出金额)))))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 19.38492325313283
+}

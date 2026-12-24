@@ -1,0 +1,13 @@
+{
+ "name": "截面—杠杆—20261127-0935-04",
+ "type": "cs",
+ "style": "杠杆",
+ "source": "符号回归",
+ "formula": "TS_Max(SafeDiv(QuickRatio, TS_Max(EMA(WROE, 238), 155)), 155)",
+ "explain": "155日最大((速动比率 / 155日最大(238日指数均值(加权净资产收益率))))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.731124042715198
+}

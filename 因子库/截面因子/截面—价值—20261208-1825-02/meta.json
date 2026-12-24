@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—20261208-1825-02",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Neg(Add(TS_Skew(Log(Log(PB)), 248), PB))",
+ "explain": "-((248日偏度(ln(ln(市净率))) + 市净率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.189233001434888
+}

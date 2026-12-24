@@ -1,0 +1,40 @@
+{
+ "method": "genetic_programming",
+ "mode": "ts",
+ "scorer": "score_ts",
+ "universe": "all_market_5026",
+ "args": {
+  "share_from": 0,
+  "pop": 30,
+  "gens": 10,
+  "seed": 22,
+  "rounds": 1,
+  "mode": "ts",
+  "keeper": 0.0,
+  "fields": "price"
+ },
+ "n_expr": 5,
+ "n_families": 5,
+ "results": [
+  {
+   "score": 19.81,
+   "len": 33
+  },
+  {
+   "score": 6.7,
+   "len": 57
+  },
+  {
+   "score": 6.08,
+   "len": 89
+  },
+  {
+   "score": 4.79,
+   "len": 48
+  },
+  {
+   "score": 1.78,
+   "len": 49
+  }
+ ]
+}

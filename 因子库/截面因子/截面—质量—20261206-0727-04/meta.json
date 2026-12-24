@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量—20261206-0727-04",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "TS_Sum(Mul(Neg(DebtToAssetValue1), Min(RAndD_ttm, ROE)), 204)",
+ "explain": "204日求和((-资产负债率 * 最小(研发费用(TTM), 净资产收益率)))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.169129194524125
+}

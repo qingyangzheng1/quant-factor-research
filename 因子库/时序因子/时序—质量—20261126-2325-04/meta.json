@@ -1,0 +1,13 @@
+{
+ "name": "时序—质量—20261126-2325-04",
+ "type": "ts",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Mul(SafeDiv(S_DQ_CLOSE, TS_ArgMin(TotalShareholderEquity, 173)), Sign(1))",
+ "explain": "((收盘价(不复权) / 173日最小值位置(股东权益合计)) * 符号(1))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 2.1015893769683425
+}

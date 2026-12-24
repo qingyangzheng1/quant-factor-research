@@ -1,0 +1,13 @@
+{
+ "name": "时序—质量—研发强度分位减PB分位把截面已证",
+ "type": "ts",
+ "style": "质量",
+ "source": "传统挖掘",
+ "formula": "Sub(TS_Rank(SafeDiv(RAndD_ttm, TotalOperatingRevenue_ttm), 750), TS_Rank(PB, 750))",
+ "explain": "(750日排名((研发费用(TTM) / 营业总收入(TTM))) - 750日排名(市净率))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.955291296269024
+}

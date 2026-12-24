@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流—分位差VWAP收盘比大单笔均额5",
+ "type": "ts",
+ "style": "资金流",
+ "source": "传统挖掘",
+ "formula": "Sub(TS_Rank(SafeDiv(S_DQ_VWAP_ADJ, S_DQ_CLOSE_ADJ), 500), TS_Rank(SafeDiv(bigin_amt, bigin_num), 500))",
+ "explain": "(500日排名((均价(后复权) / 收盘价(后复权))) - 500日排名((大单流入金额 / 大单流入笔数)))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 3.193069329287349
+}

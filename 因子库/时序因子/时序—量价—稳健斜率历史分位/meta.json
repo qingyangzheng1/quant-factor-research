@@ -1,0 +1,13 @@
+{
+ "name": "时序—量价—稳健斜率历史分位",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "Neg(TS_Rank(TS_TheilSenSlope(S_DQ_CLOSE_ADJ, 60), 250))",
+ "explain": "-(250日排名(60日Theil-Sen斜率(收盘价(后复权))))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.538279926934152
+}

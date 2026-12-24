@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—20261212-0316-08",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "SafeDiv(TS_Max(PB, 175), PB)",
+ "explain": "(175日最大(市净率) / 市净率)",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.13380673639754
+}

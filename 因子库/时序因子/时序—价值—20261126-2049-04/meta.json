@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—20261126-2049-04",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "EMA(PS, 243)",
+ "explain": "243日指数均值(市销率)",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 3.1191771454694033
+}

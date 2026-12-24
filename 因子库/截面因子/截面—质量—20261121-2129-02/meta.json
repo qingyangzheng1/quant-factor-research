@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量—20261121-2129-02",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Mul(Add(TS_Std(NetProfit_q, 141), smallout_vol), Neg(S_DQ_PRECLOSE))",
+ "explain": "((141日标准差(净利润(单季)) + 小单流出量) * -前收盘价(不复权))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.032913176821063
+}

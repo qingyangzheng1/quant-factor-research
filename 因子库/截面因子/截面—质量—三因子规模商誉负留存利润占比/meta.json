@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量—三因子规模商誉负留存利润占比",
+ "type": "cs",
+ "style": "质量",
+ "source": "传统挖掘",
+ "formula": "TS_Mean(Add(Add(CS_Rank(Neg(Log(TotalASMV))), CS_Rank(Neg(SafeDiv(GoodWill, TotalShareholderEquity)))), CS_Rank(SafeDiv(RetainedProfit, TotalShareholderEquity))), 10)",
+ "explain": "10日均值(((截面排名(-(ln(A股总市值))) + 截面排名(-((商誉 / 股东权益合计)))) + 截面排名((未分配利润 / 股东权益合计))))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.939254174694294
+}

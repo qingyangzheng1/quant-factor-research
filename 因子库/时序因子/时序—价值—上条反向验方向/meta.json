@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—上条反向验方向",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(TS_Mean(PS, 750), TS_Mean(DividendRatioTTM, 250)))",
+ "explain": "-((750日均值(市销率) / 250日均值(股息率TTM)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 12.050305359064009
+}

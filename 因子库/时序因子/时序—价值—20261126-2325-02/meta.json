@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—20261126-2325-02",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Max(ForwardPEHR, Max(-1, S_DQ_LOW))",
+ "explain": "最大(预测市盈率, 最大(-1, 最低价(不复权)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.0644547842367076
+}

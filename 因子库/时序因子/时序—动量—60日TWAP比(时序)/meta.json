@@ -1,0 +1,13 @@
+{
+ "name": "时序—动量—60日TWAP比(时序)",
+ "type": "ts",
+ "style": "动量",
+ "source": "传统挖掘",
+ "formula": "SafeDiv(Delay(S_DQ_TWAP_ADJ, 60), S_DQ_PRECLOSE)",
+ "explain": "(60日前(TWAP(后复权)) / 前收盘价(不复权))",
+ "model": "动量效应（Jegadeesh & Titman 1993）：过去相对强势的股票短期内继续跑赢。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 60,
+ "score": 11.621714988564706
+}

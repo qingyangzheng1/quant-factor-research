@@ -1,0 +1,13 @@
+{
+ "name": "截面—量价—Alpha042",
+ "type": "cs",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "SafeDiv(CS_Rank(Sub(S_DQ_VWAP_ADJ, S_DQ_CLOSE_ADJ)), CS_Rank(Add(S_DQ_VWAP_ADJ, S_DQ_CLOSE_ADJ)))",
+ "explain": "(截面排名((均价(后复权) - 收盘价(后复权))) / 截面排名((均价(后复权) + 收盘价(后复权))))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 90,
+ "score": 9.04662655126858
+}

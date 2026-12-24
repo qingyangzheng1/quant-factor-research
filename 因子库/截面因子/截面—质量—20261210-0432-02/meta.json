@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量—20261210-0432-02",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "TS_Min(Sub(Sub(Delta(WROE, 148), TS_Std(ROECut, 54)), TS_Std(ROECut, 54)), 224)",
+ "explain": "224日最小(((148日变化(加权净资产收益率) - 54日标准差(扣非净资产收益率)) - 54日标准差(扣非净资产收益率)))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.979847885483679
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—流动性—60日成交额变化(时序)",
+ "type": "ts",
+ "style": "流动性",
+ "source": "传统挖掘",
+ "formula": "Neg(SafeDiv(Sub(S_DQ_AMOUNT, Delay(S_DQ_AMOUNT, 60)), Delay(S_DQ_AMOUNT, 60)))",
+ "explain": "-(((成交额 - 60日前(成交额)) / 60日前(成交额)))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 60,
+ "score": 8.343856240439
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—量价—VWAP收盘比EMA10",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "EMA(TS_Rank(SafeDiv(S_DQ_VWAP_ADJ, S_DQ_CLOSE_ADJ), 250), 10)",
+ "explain": "10日指数均值(250日排名((均价(后复权) / 收盘价(后复权))))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 2.6988929205866032
+}

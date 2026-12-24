@@ -1,0 +1,13 @@
+{
+ "name": "时序—流动性—量价相关历史分位",
+ "type": "ts",
+ "style": "流动性",
+ "source": "传统挖掘",
+ "formula": "Neg(TS_Rank(Corr(S_DQ_CLOSE_ADJ, S_DQ_AMOUNT, 20), 250))",
+ "explain": "-(250日排名(20日相关(收盘价(后复权), 成交额)))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 2.352734628578691
+}

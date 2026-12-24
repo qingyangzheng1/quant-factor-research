@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量—20261207-0515-02",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Min(Sign(ROECut), TS_Max(Neg(ROECut), 216))",
+ "explain": "最小(符号(扣非净资产收益率), 216日最大(-扣非净资产收益率))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.8801332013078484
+}

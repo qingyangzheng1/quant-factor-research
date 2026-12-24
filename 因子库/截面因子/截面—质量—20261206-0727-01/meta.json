@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量—20261206-0727-01",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Sub(RAndD_ttm, Mul(NetProfit_ttm, PS))",
+ "explain": "(研发费用(TTM) - (净利润(TTM) * 市销率))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.258090903076707
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—动量—分位壳均收益250DL20",
+ "type": "ts",
+ "style": "动量",
+ "source": "传统挖掘",
+ "formula": "Neg(DecayLinear(TS_Rank(TS_Mean(S_DQ_RETURN_ADJ, 20), 250), 20))",
+ "explain": "-(20日线性衰减(250日排名(20日均值(日收益率(后复权)))))",
+ "model": "动量效应（Jegadeesh & Titman 1993）：过去相对强势的股票短期内继续跑赢。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.513746327927814
+}

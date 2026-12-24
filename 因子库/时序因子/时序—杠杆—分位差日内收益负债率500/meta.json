@@ -1,0 +1,13 @@
+{
+ "name": "时序—杠杆—分位差日内收益负债率500",
+ "type": "ts",
+ "style": "杠杆",
+ "source": "传统挖掘",
+ "formula": "Neg(Sub(TS_Rank(Sub(SafeDiv(S_DQ_CLOSE_ADJ, S_DQ_OPEN_ADJ), 1), 500), TS_Rank(DebtToAssetValue1, 500)))",
+ "explain": "-((500日排名(((收盘价(后复权) / 开盘价(后复权)) - 1)) - 500日排名(资产负债率)))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 3.4947500052870257
+}

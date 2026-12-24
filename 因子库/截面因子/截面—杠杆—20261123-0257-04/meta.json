@@ -1,0 +1,13 @@
+{
+ "name": "截面—杠杆—20261123-0257-04",
+ "type": "cs",
+ "style": "杠杆",
+ "source": "符号回归",
+ "formula": "EMA(Delta(DebtToAssetValue1, 58), 196)",
+ "explain": "196日指数均值(58日变化(资产负债率))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.530094326053026
+}

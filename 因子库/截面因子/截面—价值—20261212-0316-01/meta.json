@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—20261212-0316-01",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Neg(Add(TS_Min(Delay(WROE, 143), 42), PB))",
+ "explain": "-((42日最小(143日前(加权净资产收益率)) + 市净率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 9.849227168988829
+}

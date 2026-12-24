@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流—20261127-0526-07",
+ "type": "ts",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Sub(0, Add(mainnetin_vol, superout_vol))",
+ "explain": "(0 - (主力净流入量 + 超大单流出量))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 3.1086668510238713
+}

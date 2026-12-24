@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流—20261127-0239-07",
+ "type": "ts",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "SafeDiv(TS_ArgMax(Add(smallin_amt, -1), 212), mainout_amt)",
+ "explain": "(212日最大值位置((小单流入金额 + -1)) / 主力流出金额)",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 3.8158680070909248
+}

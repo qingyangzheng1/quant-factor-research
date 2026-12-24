@@ -1,0 +1,13 @@
+{
+ "name": "截面—资金流—20261127-0624-05",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "SafeDiv(TS_Sum(Delay(TS_Std(superin_vol, 98), 138), 147), TS_Std(superin_vol, 98))",
+ "explain": "(147日求和(138日前(98日标准差(超大单流入量))) / 98日标准差(超大单流入量))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 13.077171791108649
+}

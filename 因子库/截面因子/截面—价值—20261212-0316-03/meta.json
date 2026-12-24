@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—20261212-0316-03",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "SafeDiv(TS_ArgMin(WROE, 45), PB)",
+ "explain": "(45日最小值位置(加权净资产收益率) / 市净率)",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.425045146387493
+}

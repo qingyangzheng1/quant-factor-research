@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—20261120-0003-02",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Mul(Mul(TS_Max(ROE, 242), TS_Max(ROE, 242)), Add(PS, PS))",
+ "explain": "((242日最大(净资产收益率) * 242日最大(净资产收益率)) * (市销率 + 市销率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 2.006862303802317
+}

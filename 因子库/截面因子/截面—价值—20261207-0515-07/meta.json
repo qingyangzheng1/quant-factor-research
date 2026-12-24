@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—20261207-0515-07",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Delta(Max(TS_Sum(WROE, 67), Abs(Delay(PE, 237))), 210)",
+ "explain": "210日变化(最大(67日求和(加权净资产收益率), |237日前(市盈率)|))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.455659072454561
+}

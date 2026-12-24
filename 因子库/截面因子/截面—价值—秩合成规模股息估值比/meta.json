@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—秩合成规模股息估值比",
+ "type": "cs",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Add(CS_Rank(Neg(Log(NegotiableMV))), CS_Rank(SafeDiv(DividendRatioTTM, PS)))",
+ "explain": "(截面排名(-(ln(流通市值))) + 截面排名((股息率TTM / 市销率)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 9.89419495792559
+}

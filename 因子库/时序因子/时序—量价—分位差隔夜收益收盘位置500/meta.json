@@ -1,0 +1,13 @@
+{
+ "name": "时序—量价—分位差隔夜收益收盘位置500",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "Sub(TS_Rank(Sub(SafeDiv(S_DQ_OPEN_ADJ, S_DQ_PRECLOSE_ADJ), 1), 500), TS_Rank(SafeDiv(Sub(S_DQ_CLOSE_ADJ, S_DQ_LOW_ADJ), Sub(S_DQ_HIGH_ADJ, S_DQ_LOW_ADJ)), 500))",
+ "explain": "(500日排名(((开盘价(后复权) / 前收盘价(后复权)) - 1)) - 500日排名(((收盘价(后复权) - 最低价(后复权)) / (最高价(后复权) - 最低价(后复权)))))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 3.5919361168678527
+}

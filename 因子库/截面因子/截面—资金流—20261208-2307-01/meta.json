@@ -1,0 +1,13 @@
+{
+ "name": "截面—资金流—20261208-2307-01",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Sub(Add(-1, -1), TS_Max(Max(superin_amt, TS_Max(Max(superin_amt, DeferredTaxAssets), 8)), 8))",
+ "explain": "((-1 + -1) - 8日最大(最大(超大单流入金额, 8日最大(最大(超大单流入金额, 递延所得税资产)))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.760085091364079
+}

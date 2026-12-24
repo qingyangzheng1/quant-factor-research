@@ -1,0 +1,13 @@
+{
+ "name": "截面—杠杆—20261118-1656-05",
+ "type": "cs",
+ "style": "杠杆",
+ "source": "符号回归",
+ "formula": "TS_Skew(DebtToAssetValue1, 213)",
+ "explain": "213日偏度(资产负债率)",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.120994309326826
+}

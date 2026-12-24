@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—两维相减PB长比减研发强度分位",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Sub(Neg(SafeDiv(PB, TS_Mean(PB, 750))), TS_Rank(SafeDiv(RAndD_ttm, TotalAssets), 250))",
+ "explain": "(-((市净率 / 750日均值(市净率))) - 250日排名((研发费用(TTM) / 资产总计)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 12.490608708019003
+}

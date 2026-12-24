@@ -1,0 +1,13 @@
+{
+ "name": "时序—量价—Alpha024",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "IF(OR(LT(SafeDiv(Delta(SafeDiv(TS_Sum(S_DQ_CLOSE_ADJ, 100), 100), 100), Delay(S_DQ_CLOSE_ADJ, 100)), 0.05), EQ(SafeDiv(Delta(SafeDiv(TS_Sum(S_DQ_CLOSE_ADJ, 100), 100), 100), Delay(S_DQ_CLOSE_ADJ, 100)), 0.05)), Mul(Neg(1), Sub(S_DQ_CLOSE_ADJ, TS_Min(S_DQ_CLOSE_ADJ, 100))), Mul(Neg(1), Delta(S_DQ_CLOSE_ADJ, 3)))",
+ "explain": "若(((100日变化((100日求和(收盘价(后复权)) / 100)) / 100日前(收盘价(后复权))) < 0.05) 或 ((100日变化((100日求和(收盘价(后复权)) / 100)) / 100日前(收盘价(后复权))) == 0.05))则(-1 * (收盘价(后复权) - 100日最小(收盘价(后复权))))否则(-1 * 3日变化(收盘价(后复权)))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.8356882482890455
+}

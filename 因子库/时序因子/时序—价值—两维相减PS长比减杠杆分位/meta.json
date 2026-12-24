@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—两维相减PS长比减杠杆分位",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Sub(Neg(SafeDiv(PS, TS_Mean(PS, 750))), TS_Rank(SafeDiv(TotalLiability, TotalAssets), 250))",
+ "explain": "(-((市销率 / 750日均值(市销率))) - 250日排名((负债合计 / 资产总计)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.887025540444366
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—资金流—20261120-0046-05",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Sub(EMA(bigin_num, 227), bigin_num)",
+ "explain": "(227日指数均值(大单流入笔数) - 大单流入笔数)",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.575112553284761
+}

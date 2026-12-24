@@ -1,0 +1,13 @@
+{
+ "name": "时序—流动性—20261209-0617-01",
+ "type": "ts",
+ "style": "流动性",
+ "source": "符号回归",
+ "formula": "SafeDiv(Neg(amihud_5d_30min), TS_Max(Mul(zero_volume_share_30min, Max(amihud_5d_30min, relvol_seasonal20_30min)), 218))",
+ "explain": "(-30分钟Amihud非流动性(5日) / 218日最大((30分钟零成交量占比 * 最大(30分钟Amihud非流动性(5日), 30分钟相对成交量(20日季节调整)))))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 4.564409681896093
+}

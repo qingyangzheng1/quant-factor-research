@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—现金流市值比",
+ "type": "ts",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "SafeDiv(1, PCF)",
+ "explain": "(1 / 市现率)",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 9.150306135555686
+}

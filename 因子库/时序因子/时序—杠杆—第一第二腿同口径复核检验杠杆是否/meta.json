@@ -1,0 +1,13 @@
+{
+ "name": "时序—杠杆—第一第二腿同口径复核检验杠杆是否",
+ "type": "ts",
+ "style": "杠杆",
+ "source": "传统挖掘",
+ "formula": "Sub(EMA(TS_Rank(DebtToAssetValue1, 60), 20), EMA(TS_Rank(SafeDiv(TotalLiability, TotalAssets), 60), 20))",
+ "explain": "(20日指数均值(60日排名(资产负债率)) - 20日指数均值(60日排名((负债合计 / 资产总计))))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.92457382727695
+}

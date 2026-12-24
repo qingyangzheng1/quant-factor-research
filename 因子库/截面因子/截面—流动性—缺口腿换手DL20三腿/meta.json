@@ -1,0 +1,13 @@
+{
+ "name": "截面—流动性—缺口腿换手DL20三腿",
+ "type": "cs",
+ "style": "流动性",
+ "source": "传统挖掘",
+ "formula": "Add(Add(CS_Rank(DecayLinear(Neg(S_DQ_TURNOVER_RATE), 20)), CS_Rank(Neg(Log(TotalASMV)))), CS_Rank(TS_Mean(SafeDiv(S_DQ_OPEN_ADJ, S_DQ_PRECLOSE_ADJ), 20)))",
+ "explain": "((截面排名(20日线性衰减(-换手率)) + 截面排名(-(ln(A股总市值)))) + 截面排名(20日均值((开盘价(后复权) / 前收盘价(后复权)))))",
+ "model": "流动性溢价/忽视效应：低流动性、低关注度股票交易成本高，要求更高预期回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 13.617580513574618
+}

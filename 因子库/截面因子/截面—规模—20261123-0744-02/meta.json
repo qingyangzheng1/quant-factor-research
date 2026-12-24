@@ -1,0 +1,13 @@
+{
+ "name": "截面—规模—20261123-0744-02",
+ "type": "cs",
+ "style": "规模",
+ "source": "符号回归",
+ "formula": "Mul(TS_Min(Delta(TotalASMV, 233), 118), TotalASMV)",
+ "explain": "(118日最小(233日变化(A股总市值)) * A股总市值)",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.999691537088141
+}

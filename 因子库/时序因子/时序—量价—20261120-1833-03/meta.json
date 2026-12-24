@@ -1,0 +1,13 @@
+{
+ "name": "时序—量价—20261120-1833-03",
+ "type": "ts",
+ "style": "量价",
+ "source": "符号回归",
+ "formula": "TS_Mean(high_low_time_diff_30min, 214)",
+ "explain": "214日均值(30分钟高低点时间差)",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.9063430471195044
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流—20261207-0233-05",
+ "type": "ts",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Sub(NAPS, Mul(Mul(TS_Max(GoodWill, 180), Mul(smallin_num, Delta(Mul(Abs(TS_Max(S_DQ_CLOSE, 143)), bigin_num), 75))), S_DQ_TWAP))",
+ "explain": "(每股净资产 - ((180日最大(商誉) * (小单流入笔数 * 75日变化((|143日最大(收盘价(不复权))| * 大单流入笔数)))) * TWAP))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.436078933763199
+}

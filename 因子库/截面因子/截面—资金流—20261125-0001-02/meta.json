@@ -1,0 +1,13 @@
+{
+ "name": "截面—资金流—20261125-0001-02",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "TS_Min(Sub(Delay(TS_Mean(S_DQ_RETURN, 179), 210), TS_Rank(smallin_vol, 154)), 25)",
+ "explain": "25日最小((210日前(179日均值(日收益率)) - 154日排名(小单流入量)))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.251080545661118
+}

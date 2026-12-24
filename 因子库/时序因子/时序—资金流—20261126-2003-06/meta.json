@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流—20261126-2003-06",
+ "type": "ts",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Delta(TS_Product(superout_vol, 8), 215)",
+ "explain": "215日变化(8日累乘(超大单流出量))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": null
+}

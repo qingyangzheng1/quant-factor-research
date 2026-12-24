@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量—20261127-0935-02",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "TS_Max(SafeDiv(QuickRatio, TS_Max(Mul(ROA, ROECut), 155)), 155)",
+ "explain": "155日最大((速动比率 / 155日最大((总资产收益率 * 扣非净资产收益率))))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.738403304745267
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—行业中性PB股息合成",
+ "type": "cs",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "IndNeutralize(Add(CS_Rank(Neg(PB)), CS_Rank(DividendRatioTTM)))",
+ "explain": "行业中性化((截面排名(-市净率) + 截面排名(股息率TTM)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.817804532196707
+}

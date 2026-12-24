@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—20261210-0432-05",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "TS_Skew(TS_Rank(PS, 7), 189)",
+ "explain": "189日偏度(7日排名(市销率))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.234568818366583
+}

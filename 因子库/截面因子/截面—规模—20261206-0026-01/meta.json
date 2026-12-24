@@ -1,0 +1,13 @@
+{
+ "name": "截面—规模—20261206-0026-01",
+ "type": "cs",
+ "style": "规模",
+ "source": "符号回归",
+ "formula": "TS_Mean(SafeDiv(TS_ArgMax(SafeDiv(TotalShares, Mul(S_DQ_AMOUNT, FloatShare)), 140), Mul(S_DQ_VOLUME, NegotiableMV)), 23)",
+ "explain": "23日均值((140日最大值位置((总股本 / (成交额 * 流通股本))) / (成交量 * 流通市值)))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 8.808459566469564
+}

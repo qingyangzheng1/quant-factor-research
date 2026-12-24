@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—20261211-2356-04",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Neg(Sub(PS, TS_ArgMax(OperatingProfitMargin, 65)))",
+ "explain": "-((市销率 - 65日最大值位置(营业利润率)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.034938363294671
+}

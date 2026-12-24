@@ -1,0 +1,13 @@
+{
+ "name": "时序—价值—20261123-0430-01",
+ "type": "ts",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Neg(Sub(TS_Min(DividendRatioTTM, 3), Log(PB)))",
+ "explain": "-((3日最小(股息率TTM) - ln(市净率)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.789128809493611
+}

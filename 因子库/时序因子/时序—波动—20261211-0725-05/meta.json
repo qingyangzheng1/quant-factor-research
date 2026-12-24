@@ -1,0 +1,13 @@
+{
+ "name": "时序—波动—20261211-0725-05",
+ "type": "ts",
+ "style": "波动",
+ "source": "符号回归",
+ "formula": "Mul(midin_num, TS_Skew(Log(TS_ArgMax(rv_z20_30min, 154)), 44))",
+ "explain": "(中单流入笔数 * 44日偏度(ln(154日最大值位置(30分钟已实现波动z分数(20日)))))",
+ "model": "低波动异象：低波动、低回撤的股票风险调整后表现更优。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 7.870097027275202
+}

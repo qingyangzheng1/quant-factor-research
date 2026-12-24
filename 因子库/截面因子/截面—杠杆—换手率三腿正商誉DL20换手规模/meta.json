@@ -1,0 +1,13 @@
+{
+ "name": "截面—杠杆—换手率三腿正商誉DL20换手规模",
+ "type": "cs",
+ "style": "杠杆",
+ "source": "传统挖掘",
+ "formula": "Add(Add(CS_Rank(DecayLinear(Neg(S_DQ_TURNOVER_RATE), 20)), CS_Rank(Neg(Log(TotalASMV)))), CS_Rank(GoodWill))",
+ "explain": "((截面排名(20日线性衰减(-换手率)) + 截面排名(-(ln(A股总市值)))) + 截面排名(商誉))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.663670992289264
+}

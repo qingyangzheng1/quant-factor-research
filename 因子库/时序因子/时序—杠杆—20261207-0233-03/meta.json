@@ -1,0 +1,13 @@
+{
+ "name": "时序—杠杆—20261207-0233-03",
+ "type": "ts",
+ "style": "杠杆",
+ "source": "符号回归",
+ "formula": "Min(EMA(mainout_vol, 214), Mul(TS_Sum(S_DQ_RETURN, 196), Mul(DeferredTaxAssets, S_DQ_TWAP)))",
+ "explain": "最小(214日指数均值(主力流出量), (196日求和(日收益率) * (递延所得税资产 * TWAP)))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 2.71899057205603
+}

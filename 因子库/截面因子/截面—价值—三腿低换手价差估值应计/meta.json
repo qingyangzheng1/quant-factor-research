@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—三腿低换手价差估值应计",
+ "type": "cs",
+ "style": "价值",
+ "source": "传统挖掘",
+ "formula": "Add(Add(Sub(CS_Rank(DecayLinear(Neg(S_DQ_TURNOVER_RATE), 20)), CS_Rank(Log(NegotiableMV))), CS_Rank(Neg(PB))), CS_Rank(SafeDiv(Sub(NetProfit, NetOperateCashFlow), TotalAssets)))",
+ "explain": "(((截面排名(20日线性衰减(-换手率)) - 截面排名(ln(流通市值))) + 截面排名(-市净率)) + 截面排名(((净利润 - 经营现金流净额) / 资产总计)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 14.462773874019874
+}

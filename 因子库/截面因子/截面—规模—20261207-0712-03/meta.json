@@ -1,0 +1,13 @@
+{
+ "name": "截面—规模—20261207-0712-03",
+ "type": "cs",
+ "style": "规模",
+ "source": "符号回归",
+ "formula": "TS_Sum(TS_Rank(Neg(NegotiableMV), 237), 19)",
+ "explain": "19日求和(237日排名(-流通市值))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.658909678220107
+}

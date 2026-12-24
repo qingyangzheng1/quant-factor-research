@@ -1,0 +1,13 @@
+{
+ "name": "截面—资金流—20261122-0358-01",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Sub(TS_Std(smallout_vol, 61), TS_Max(TS_Max(midout_vol, 6), 22))",
+ "explain": "(61日标准差(小单流出量) - 22日最大(6日最大(中单流出量)))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.576638700796758
+}

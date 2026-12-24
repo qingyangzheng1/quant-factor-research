@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—20261210-0432-06",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "TS_Min(Sub(Sub(Sign(-1), Delta(EMA(PS, 224), 144)), TS_Std(ROECut, 54)), 224)",
+ "explain": "224日最小(((符号(-1) - 144日变化(224日指数均值(市销率))) - 54日标准差(扣非净资产收益率)))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.849702784814185
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—规模—价差小市值秩减高波秩小市值且低波",
+ "type": "cs",
+ "style": "规模",
+ "source": "传统挖掘",
+ "formula": "Sub(CS_Rank(Neg(Log(TotalASMV))), CS_Rank(TS_Std(S_DQ_RETURN, 60)))",
+ "explain": "(截面排名(-(ln(A股总市值))) - 截面排名(60日标准差(日收益率)))",
+ "model": "规模效应（Banz 1981）：小市值公司承担更高的经营与流动性风险，要求更高预期收益。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 16.260943767587868
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—资金流—20261126-0355-03",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "TS_Mean(Sub(Min(Add(Delay(superin_amt, 31), S_DQ_RETURN), Neg(TS_Product(EMA(TS_Min(Mul(S_DQ_LOW, RetainedProfit), 159), 158), 16))), TS_Max(Delay(superin_amt, 31), 89)), 197)",
+ "explain": "197日均值((最小((31日前(超大单流入金额) + 日收益率), -(16日累乘(158日指数均值(159日最小((最低价(不复权) * 未分配利润)))))) - 89日最大(31日前(超大单流入金额))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": null
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—量价—下行上行波动比",
+ "type": "ts",
+ "style": "量价",
+ "source": "传统挖掘",
+ "formula": "SafeDiv(TS_Std(Min(S_DQ_RETURN_ADJ, 0), 20), TS_Std(Max(S_DQ_RETURN_ADJ, 0), 20))",
+ "explain": "(20日标准差(最小(日收益率(后复权), 0)) / 20日标准差(最大(日收益率(后复权), 0)))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 2.3961300927534586
+}

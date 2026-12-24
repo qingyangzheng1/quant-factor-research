@@ -1,0 +1,13 @@
+{
+ "name": "截面—资金流—20261206-0337-02",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "TS_Skew(TS_Rank(superin_vol, 54), 57)",
+ "explain": "57日偏度(54日排名(超大单流入量))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.655458901652247
+}

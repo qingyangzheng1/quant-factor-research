@@ -1,0 +1,13 @@
+{
+ "name": "截面—量价—20261118-2127-05",
+ "type": "cs",
+ "style": "量价",
+ "source": "符号回归",
+ "formula": "TS_Std(TS_Std(EMA(TS_Std(EMA(Delta(EMA(Delay(Sub(tail_reversal_30min, 1), 26), 102), 4), 102), 4), 102), 4), 243)",
+ "explain": "243日标准差(4日标准差(102日指数均值(4日标准差(102日指数均值(4日变化(102日指数均值(26日前((30分钟尾部反转 - 1)))))))))",
+ "model": "不可解释",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.401458319332671
+}

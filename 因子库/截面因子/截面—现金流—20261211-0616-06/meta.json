@@ -1,0 +1,13 @@
+{
+ "name": "截面—现金流—20261211-0616-06",
+ "type": "cs",
+ "style": "现金流",
+ "source": "符号回归",
+ "formula": "Neg(EMA(NonoperatingExpense, 60))",
+ "explain": "-(60日指数均值(营业外支出))",
+ "model": "现金流因子：经营现金流质量高的公司盈利更可持续，应享溢价。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 6.526516258723434
+}

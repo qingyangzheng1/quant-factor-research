@@ -1,0 +1,13 @@
+{
+ "name": "截面—杠杆—20261206-0617-03",
+ "type": "cs",
+ "style": "杠杆",
+ "source": "符号回归",
+ "formula": "Sub(Min(CurrentRatio, ROA), Sub(ROA, QuickRatio))",
+ "explain": "(最小(流动比率, 总资产收益率) - (总资产收益率 - 速动比率))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 5.940711112756457
+}

@@ -1,0 +1,13 @@
+{
+ "name": "时序—波动—20261207-0021-01",
+ "type": "ts",
+ "style": "波动",
+ "source": "符号回归",
+ "formula": "EMA(Neg(Add(max_dd_30min, max_run_up_30min)), 116)",
+ "explain": "116日指数均值(-((30分钟最大回撤 + 30分钟最大涨幅)))",
+ "model": "低波动异象：低波动、低回撤的股票风险调整后表现更优。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 12.09261721256794
+}

@@ -1,0 +1,13 @@
+{
+ "name": "截面—价值—20261207-0515-08",
+ "type": "cs",
+ "style": "价值",
+ "source": "符号回归",
+ "formula": "Neg(Add(Sub(TS_Std(PB, 188), TS_Skew(Neg(PB), 138)), Delay(TS_Min(DividendRatioTTM, 13), 120)))",
+ "explain": "-(((188日标准差(市净率) - 138日偏度(-市净率)) + 120日前(13日最小(股息率TTM))))",
+ "model": "价值因子（Fama-French HML）：估值低（或高）反映定价偏离与风险补偿，长期向均值回归。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 4.9996271190180455
+}

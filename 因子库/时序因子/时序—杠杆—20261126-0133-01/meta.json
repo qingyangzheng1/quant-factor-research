@@ -1,0 +1,13 @@
+{
+ "name": "时序—杠杆—20261126-0133-01",
+ "type": "ts",
+ "style": "杠杆",
+ "source": "符号回归",
+ "formula": "SafeDiv(SafeDiv(S_DQ_HIGH, DeferredTaxAssets), Sign(-1))",
+ "explain": "((最高价(不复权) / 递延所得税资产) / 符号(-1))",
+ "model": "杠杆约束与财务困境：高杠杆放大经营风险，风险补偿与困境成本并存。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 18.82638485782405
+}

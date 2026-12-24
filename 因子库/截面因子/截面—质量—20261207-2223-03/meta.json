@@ -1,0 +1,13 @@
+{
+ "name": "截面—质量—20261207-2223-03",
+ "type": "cs",
+ "style": "质量",
+ "source": "符号回归",
+ "formula": "Sub(Sub(PCFTTM, Max(Max(BasicEPS, S_DQ_HIGH), Min(bigin_num, RetainedProfit))), TS_Std(TS_Sum(BasicEPS, 66), 204))",
+ "explain": "((市现率TTM - 最大(最大(基本每股收益, 最高价(不复权)), 最小(大单流入笔数, 未分配利润))) - 204日标准差(66日求和(基本每股收益)))",
+ "model": "质量溢价（QMJ）：高盈利、盈利稳定、低杠杆的公司股票获得更高回报。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 11.705989301266017
+}

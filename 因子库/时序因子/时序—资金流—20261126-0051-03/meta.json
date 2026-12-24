@@ -1,0 +1,13 @@
+{
+ "name": "时序—资金流—20261126-0051-03",
+ "type": "ts",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Mul(Log(S_DQ_TWAP), TS_Max(TS_Rank(TS_Max(TS_Max(TS_Rank(TS_Max(EMA(smallin_num, 168), 41), 83), 41), 41), 83), 41))",
+ "explain": "(ln(TWAP) * 41日最大(83日排名(41日最大(41日最大(83日排名(41日最大(168日指数均值(小单流入笔数))))))))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 1.7499828903611452
+}

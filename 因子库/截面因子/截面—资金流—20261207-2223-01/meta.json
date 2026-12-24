@@ -1,0 +1,13 @@
+{
+ "name": "截面—资金流—20261207-2223-01",
+ "type": "cs",
+ "style": "资金流",
+ "source": "符号回归",
+ "formula": "Sub(Sub(Neg(Mul(midin_num, TotalProfit)), Max(TS_ArgMin(mainout_amt, 235), Mul(bigin_num, Sub(Neg(Mul(midin_num, TotalProfit)), Sign(1))))), Mul(bigin_num, DeferredTaxAssets))",
+ "explain": "((-((中单流入笔数 * 利润总额)) - 最大(235日最小值位置(主力流出金额), (大单流入笔数 * (-((中单流入笔数 * 利润总额)) - 符号(1))))) - (大单流入笔数 * 递延所得税资产))",
+ "model": "订单流/资金流：大单净买入反映知情交易者需求，大单净流出代表抛压。",
+ "holding": 1,
+ "groups": 5,
+ "warmup_days": 400,
+ "score": 10.258155334428148
+}
