@@ -13,11 +13,15 @@ for f in market_daily_a_share.parquet market_moneyflow_a_share.parquet \
   curl -L -O "$BASE/$f"
 done
 
-# 高频特征表拆分为两个分片，下载后拼接
-curl -L -O "$BASE/hf2lf_daily_a_share.parquet.part-aa"
-curl -L -O "$BASE/hf2lf_daily_a_share.parquet.part-ab"
+# 高频特征表拆分为 4 个分片，下载后按顺序拼接
+for p in part-a00 part-a01 part-a02 part-ab; do
+  curl -L -O "$BASE/hf2lf_daily_a_share.parquet.$p"
+done
 mkdir -p hf2lf_daily
-cat hf2lf_daily_a_share.parquet.part-aa hf2lf_daily_a_share.parquet.part-ab \
+cat hf2lf_daily_a_share.parquet.part-a00 \
+    hf2lf_daily_a_share.parquet.part-a01 \
+    hf2lf_daily_a_share.parquet.part-a02 \
+    hf2lf_daily_a_share.parquet.part-ab \
   > hf2lf_daily/hf2lf_daily_a_share.parquet
 ```
 

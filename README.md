@@ -136,9 +136,12 @@ PYTHON=/path/to/python bash 一轮挖掘.sh cs full demo 18 40 "--price-gate 0"
 
 **https://github.com/qingyangzheng1/quant-factor-research/releases/tag/data-v1**
 
-- `hf2lf_daily_a_share.parquet`（2.47GB）超过 Release 单文件 2GB 限制，已拆为 `part-aa` / `part-ab` 两个分片；下载后按顺序拼接：
+- `hf2lf_daily_a_share.parquet`（2.47GB）超过 Release 单文件 2GB 限制，已拆为 4 个分片（`part-a00` / `part-a01` / `part-a02` / `part-ab`）；下载后按顺序拼接：
   ```bash
-  cat hf2lf_daily_a_share.parquet.part-aa hf2lf_daily_a_share.parquet.part-ab > hf2lf_daily_a_share.parquet
+  cat hf2lf_daily_a_share.parquet.part-a00 \
+      hf2lf_daily_a_share.parquet.part-a01 \
+      hf2lf_daily_a_share.parquet.part-a02 \
+      hf2lf_daily_a_share.parquet.part-ab > hf2lf_daily_a_share.parquet
   ```
 - 其余表均为完整单文件，下载后按 `数据资料/原始数据/README.md` 的目录结构放置；
 - 原始数据受上游数据条款约束，仅限研究与教育使用。
